@@ -42,6 +42,7 @@ After=network.target
 [Service]
 User=$SERVICE_USER
 Group=$SERVICE_USER
+EnvironmentFile=$PROJECT_DIR/config/app.env
 WorkingDirectory=$PROJECT_DIR/app
 ExecStart=$PROJECT_DIR/app/venv/bin/python app.py
 Restart=always
