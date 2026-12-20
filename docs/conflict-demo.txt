@@ -1,1 +1,2 @@
-Deployment environment: Development
+Deployment environment: Development and Production
+Conflict resolved manually.
